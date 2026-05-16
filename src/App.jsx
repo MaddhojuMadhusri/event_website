@@ -150,7 +150,7 @@ const ShreeEventsWebsite = () => {
       <div className="fixed bottom-8 right-8 z-40 flex flex-col gap-4">
         {/* WhatsApp Button */}
         <a
-          href="https://wa.me/919177000200?text=Hello%20Shree%20Events%2C%20I%20would%20like%20to%20inquire%20about%20your%20services"
+          href="https://wa.me/918885501600?text=Hello%20Shree%20Events%2C%20I%20would%20like%20to%20inquire%20about%20your%20services"
           target="_blank"
           rel="noopener noreferrer"
           className="p-4 rounded-full text-white shadow-lg transition-all hover:scale-110"
